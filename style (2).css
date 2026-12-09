@@ -1,0 +1,628 @@
+a
+/* =====================================
+   UCLM CAMPUS FINDS - COMPLETE CSS
+===================================== */
+
+/* 1. GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --blue: #17468B;
+    --dark-blue: #102B70;
+    --yellow: #F4D719;
+    --light-blue: #EAF1FC;
+    --background: #F4F7FC;
+    --white: #FFFFFF;
+    --text: #263445;
+    --gray: #6B7280;
+    --border: #DCE3ED;
+    --green: #198754;
+    --red: #DC3545;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+button, input, textarea, select {
+    font-family: inherit;
+}
+
+/* 2. MAIN HEADER */
+
+.main-header {
+    min-height: 85px;
+    padding: 15px 6%;
+    background: var(--blue);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-section img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.logo-section h2 {
+    color: var(--white);
+    font-size: 21px;
+}
+
+.main-header nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-header nav a {
+    color: var(--white);
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.main-header nav a:hover {
+    color: var(--yellow);
+}
+
+/* 3. DASHBOARD INTRO */
+
+.dashboard-intro {
+    width: 88%;
+    min-height: 350px;
+    margin: 30px auto;
+    padding: 50px;
+    border-radius: 18px;
+    background:
+        linear-gradient(90deg, rgba(16,43,112,.90), rgba(16,43,112,.35)),
+        url("images/campus.jpg") center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: var(--white);
+}
+
+.dashboard-intro h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.dashboard-intro p {
+    max-width: 550px;
+    margin-bottom: 25px;
+}
+
+.dashboard-intro a {
+    padding: 12px 25px;
+    background: var(--yellow);
+    color: var(--dark-blue);
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.dashboard-intro a:hover {
+    background: var(--white);
+}
+
+/* 4. SEARCH SECTION */
+
+.search-section,
+.products-section,
+.my-listings {
+    width: 88%;
+    margin: 40px auto;
+}
+
+.search-section {
+    text-align: center;
+}
+
+.search-section h2,
+.products-section h2,
+.my-listings h2 {
+    color: var(--dark-blue);
+    margin-bottom: 20px;
+}
+
+.search-section input {
+    width: 65%;
+    max-width: 600px;
+    padding: 14px 18px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.search-section button {
+    padding: 14px 25px;
+    margin-left: 5px;
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-section button:hover {
+    background: var(--dark-blue);
+}
+
+/* 5. PRODUCT CARDS */
+
+#product-list,
+#my-products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.product-card {
+    padding: 16px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.05);
+}
+
+.product-card:hover {
+    box-shadow: 0 7px 18px rgba(0,0,0,.10);
+}
+
+.product-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.product-card h3 {
+    color: var(--dark-blue);
+    margin-bottom: 8px;
+}
+
+.product-card p {
+    color: var(--gray);
+    font-size: 14px;
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+/* 6. PRODUCT STATUS */
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.available {
+    background: #D8F3E3;
+    color: var(--green);
+}
+
+.sold-out {
+    background: #FCE1E3;
+    color: var(--red);
+}
+
+/* 7. CONTACT SELLER */
+
+.contact-seller {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    background: var(--blue);
+    color: white;
+    border-radius: 7px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.contact-seller:hover {
+    background: var(--dark-blue);
+}
+
+/* 8. PROFILE AND UPLOAD CONTAINERS */
+
+.profile-container,
+.upload-container {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.profile-container h1,
+.upload-container h1 {
+    color: var(--dark-blue);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-picture {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-picture img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--yellow);
+}
+
+/* 9. PROFILE AND UPLOAD FORMS */
+
+#profile-form,
+.upload-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+#profile-form label,
+.upload-container label {
+    margin: 12px 0 6px;
+    color: var(--dark-blue);
+    font-weight: bold;
+}
+
+#profile-form input,
+.upload-container input,
+.upload-container textarea,
+.upload-container select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+#profile-form input:focus,
+.upload-container input:focus,
+.upload-container textarea:focus,
+.upload-container select:focus {
+    outline: none;
+    border-color: var(--blue);
+}
+
+#profile-form input[readonly] {
+    background: #F0F2F5;
+}
+
+.upload-container textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#profile-form small {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+/* 10. PROFILE AND UPLOAD BUTTONS */
+
+#profile-form button,
+.upload-container button {
+    padding: 13px;
+    margin-top: 20px;
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#profile-form button:hover,
+.upload-container button:hover {
+    background: var(--dark-blue);
+}
+
+/* 11. MY LISTINGS BUTTONS */
+
+.product-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 15px;
+}
+
+.product-actions a,
+.product-actions button {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+}
+
+.product-actions .contact-seller {
+    background: var(--yellow);
+    color: var(--dark-blue);
+}
+
+.product-actions button:nth-child(2) {
+    background: var(--blue);
+    color: white;
+}
+
+.product-actions button:nth-child(3) {
+    background: var(--light-blue);
+    color: var(--blue);
+}
+
+.product-actions button:nth-child(4) {
+    background: #FFE5E5;
+    color: var(--red);
+}
+
+/* =====================================
+   12. LOGIN AND REGISTRATION DESIGN
+===================================== */
+
+/* Background */
+
+body:has(.login-container),
+body:has(.register-container) {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #EAF1FC, #FFF9DC, #EAF1FC);
+}
+
+/* Header on login and registration pages */
+
+body:has(.login-container) .main-header,
+body:has(.register-container) .main-header {
+    background: white;
+    padding: 20px 7%;
+    box-shadow: 0 3px 12px rgba(0,0,0,.06);
+}
+
+body:has(.login-container) .logo-section h2,
+body:has(.register-container) .logo-section h2 {
+    color: var(--blue);
+    font-size: 23px;
+    border-left: 5px solid var(--yellow);
+    padding-left: 12px;
+}
+
+/* Login and registration cards */
+
+.login-container,
+.register-container {
+    width: 90%;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 38px;
+    background: white;
+    border-radius: 18px;
+    border-top: 6px solid var(--yellow);
+    box-shadow: 0 12px 35px rgba(23,70,139,.12);
+    text-align: center;
+}
+
+/* Titles */
+
+.login-container h1,
+.register-container h1 {
+    color: var(--blue);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.login-container > p:first-of-type,
+.register-container > p:first-of-type {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Login and registration forms */
+
+#login-form,
+#register-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+#login-form label,
+#register-form label {
+    color: var(--dark-blue);
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+#login-form input,
+#register-form input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 17px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+#login-form input:focus,
+#register-form input:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(23,70,139,.10);
+}
+
+/* Login and registration buttons */
+
+#login-form button,
+#register-form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+#login-form button:hover,
+#register-form button:hover {
+    background: var(--dark-blue);
+}
+
+/* Links below the forms */
+
+.login-container > p:last-of-type,
+.register-container > p:last-of-type {
+    color: var(--gray);
+    font-size: 14px;
+    margin-top: 22px;
+}
+
+.login-container a,
+.register-container a {
+    color: var(--blue);
+    font-weight: bold;
+}
+
+.login-container a:hover,
+.register-container a:hover {
+    color: var(--dark-blue);
+    text-decoration: underline;
+}
+
+/* Footer on login and registration pages */
+
+body:has(.login-container) footer,
+body:has(.register-container) footer {
+    margin-top: auto;
+}
+
+/* 13. FOOTER */
+
+footer {
+    width: 100%;
+    margin-top: 60px;
+    padding: 22px;
+    background: var(--dark-blue);
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* =====================================
+   14. TABLET AND MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 900px) {
+    .main-header {
+        padding: 15px 4%;
+    }
+
+    .main-header nav {
+        gap: 15px;
+    }
+
+    .dashboard-intro,
+    .search-section,
+    .products-section,
+    .my-listings {
+        width: 92%;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-header {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .logo-section img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .logo-section h2 {
+        font-size: 18px;
+    }
+
+    .main-header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .main-header nav a {
+        font-size: 13px;
+    }
+
+    .dashboard-intro {
+        min-height: 300px;
+        padding: 25px;
+    }
+
+    .dashboard-intro h1 {
+        font-size: 27px;
+    }
+
+    .dashboard-intro p {
+        font-size: 14px;
+    }
+
+    .search-section input,
+    .search-section button {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    #product-list,
+    #my-products {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-container,
+    .upload-container,
+    .login-container,
+    .register-container {
+        margin: 25px auto;
+        padding: 22px;
+    }
+}

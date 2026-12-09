@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCLM CAMPUS FINDS | My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo-section">
+            <img src="images/University_of_Cebu_Logo.png" alt="University of Cebu Logo">
+            <h2>UCLM CAMPUS FINDS</h2>
+        </div>
+
+        <nav>
+            <a href="dashboard.html">Home</a>
+            <a href="upload.html">Sell an Item</a>
+            <a href="profile.html">My Profile</a>
+            <a href="login.html">Log Out</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="profile-container">
+            <h1>My Profile</h1>
+
+            <div class="profile-picture">
+                <img src="images/profile.png" alt="Profile Picture">
+            </div>
+
+            <form id="profile-form">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Your full name">
+
+                <label for="email">Student Email</label>
+                <input type="email" id="email" placeholder="Your student email" readonly>
+
+                <label for="messenger">Messenger Link</label>
+                <input type="url" id="messenger" placeholder="https://m.me/yourusername">
+
+                <small>Buyers will use this link to contact you about your products.</small>
+
+                <button type="submit">Save Changes</button>
+            </form>
+        </section>
+
+        <section class="my-listings">
+            <h2>My Listings</h2>
+            <div id="my-products"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 UCLM CAMPUS FINDS | UCLM Student Marketplace</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
