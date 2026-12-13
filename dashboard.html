@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCLM CAMPUS FINDS | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo-section">
+            <img src="images/University_of_Cebu_Logo.png" alt="University of Cebu Logo">
+            <h2>UCLM CAMPUS FINDS</h2>
+        </div>
+
+        <nav>
+            <a href="dashboard.html">Home</a>
+            <a href="upload.html">Sell an Item</a>
+            <a href="profile.html">My Profile</a>
+            <a href="login.html">Log Out</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="dashboard-intro">
+            <h1>Welcome to UCLM Campus Finds!</h1>
+            <p>Find affordable secondhand school materials from fellow UC students.</p>
+            <a href="upload.html">Sell Your Items</a>
+        </section>
+
+        <section class="search-section">
+            <h2>Find What You Need</h2>
+
+            <input
+                type="search"
+                id="search"
+                placeholder="Search for books, calculators, and more..."
+            >
+
+            <button type="button" id="search-button">Search</button>
+        </section>
+
+        <section class="products-section">
+            <h2>Available Products</h2>
+            <div id="product-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 UCLM CAMPUS FINDS | UCLM Student Marketplace</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

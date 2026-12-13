@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCLM CAMPUS FINDS | Upload Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo-section">
+            <img src="images/University_of_Cebu_Logo.png" alt="University of Cebu Logo">
+            <h2>UCLM CAMPUS FINDS</h2>
+        </div>
+
+        <nav>
+            <a href="dashboard.html">Home</a>
+            <a href="upload.html">Sell an Item</a>
+            <a href="profile.html">My Profile</a>
+            <a href="login.html">Log Out</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="upload-container">
+            <h1>Sell Your School Materials</h1>
+            <p>Give your pre-loved school items a second life!</p>
+
+            <form id="upload-form">
+                <label for="product-name">Product Name</label>
+                <input type="text" id="product-name" placeholder="Enter product name" required>
+
+                <label for="category">Category</label>
+                <select id="category" required>
+                    <option value="">Select a category</option>
+                    <option value="Books">Books</option>
+                    <option value="School Supplies">School Supplies</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Others">Others</option>
+                </select>
+
+                <label for="description">Description</label>
+                <textarea id="description" placeholder="Describe your product" required></textarea>
+
+                <label for="price">Price (₱)</label>
+                <input type="number" id="price" placeholder="Enter price" min="0" step="0.01" required>
+
+                <label for="condition">Product Condition</label>
+                <select id="condition" required>
+                    <option value="">Select condition</option>
+                    <option value="Brand New">Brand New</option>
+                    <option value="Like New">Like New</option>
+                    <option value="Good">Good</option>
+                    <option value="Fair">Fair</option>
+                </select>
+
+                <label for="product-image">Product Photo</label>
+                <input type="file" id="product-image" accept="image/*" required>
+
+                <label for="messenger">Messenger Link</label>
+                <input type="url" id="messenger" placeholder="Enter your Messenger link" required>
+
+                <button type="submit">Upload Product</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 UCLM CAMPUS FINDS | UCLM Student Marketplace</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
